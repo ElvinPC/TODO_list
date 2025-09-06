@@ -2,7 +2,7 @@ from os import access
 from rest_framework_simplejwt .tokens import RefreshToken
 from rest_framework_simplejwt.exceptions import AuthenticationFailed
 
-def get_token_for_user(user):
+def get_tokens_for_user(user):
     if not user.is_active:
         raise AuthenticationFailed("User is not active")
 
